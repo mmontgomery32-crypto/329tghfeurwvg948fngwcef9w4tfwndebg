@@ -90,7 +90,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 /* ---------- weapons data ---------- */
 const SCHEMA=[['dmg','Damage per pellet',1,200,1],['rpm','Fire rate (RPM)',30,1200,10],['mag','Magazine size',1,100,1],['rel','Reload time (s)',0.3,4,0.1],['spr','Spread (deg)',0,12,0.1],['pel','Pellets per shot',1,16,1],['rng','Range (m)',10,150,1],['rec','Recoil',0,3,0.05],['len','Barrel length',0.3,1.4,0.05]];
 const DEF0=[
-{n:'REC7',dmg:22,rpm:600,mag:30,rel:1.6,spr:1.2,pel:1,rng:90,rec:.6,len:.8,auto:1,col:'#19e3ff',eq:1},
+{n:'REC7',dmg:22,rpm:6000,mag:30,rel:1.6,spr:1.2,pel:100,rng:90,rec:0,len:.8,auto:1,col:'#19e3ff',eq:1},
 {n:'Remington 850',dmg:11,rpm:70,mag:6,rel:2.2,spr:6,pel:15,rng:30,rec:1.8,len:.6,auto:0,col:'#ff9a1f',eq:1},
 {n:'M82 Barrett',dmg:160,rpm:55,mag:10,rel:3,spr:.1,pel:1,rng:200,rec:2.6,len:1.4,auto:0,col:'#b46bff',eq:1},
 {n:'P90',dmg:13,rpm:950,mag:40,rel:1.4,spr:3,pel:1,rng:50,rec:.35,len:.5,auto:1,col:'#3dff8a',eq:1}];
